@@ -2,7 +2,7 @@
 
 This repository contains a single-file research implementation of the method described in:
 
-**"CMEN: Convolution-Mamba Bidirectional Interaction Network with FA-ASP Prototype Knowledge Distillation for Robust Brain Tumor Segmentation under Missing MRI Modalities"**
+**"CMEN: Mamba Bidirectional Interaction Network with FA-ASP Knowledge Distillation for Robust Brain Tumor Segmentation under Missing MRI Modalities"**
 
 ## Overview
 
